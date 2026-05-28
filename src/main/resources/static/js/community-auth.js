@@ -95,6 +95,8 @@ async function doRegister() {
 async function doLogin() {
   const loginId = document.getElementById("login-id").value.trim();
   const password = document.getElementById("login-password").value.trim();
+  document.getElementById('nav-login-btn').style.display = 'none';
+  document.getElementById('nav-mypage-btn').style.display = 'inline-flex';
 
   if (!loginId || !password) {
     showToast("아이디와 비밀번호를 입력해주세요.", "⚠️");
